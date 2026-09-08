@@ -1,3 +1,2 @@
 # Documentation
-* 
-   ## [COINALgebra Classes](https://liamlschmidt.github.io/COINAlgebra/)
+* ## [COINAlgebra Classes](https://liamlschmidt.github.io/COINAlgebra/)
