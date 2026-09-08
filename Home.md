@@ -1,3 +1,3 @@
 # Welcome to the COINAlgebra wiki!
-#Documentation
+# Documentation
 [COINALgebra Classes](https://liamlschmidt.github.io/COINAlgebra/)
